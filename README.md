@@ -7,6 +7,13 @@ This repository contains the source code for my master's thesis project:
 > **Layer-wise Candidate-conditioned Separability and Internal Robustness in Large Language Models**  
 > **Nasim Maleki Najafabadi — Dalarna University**
 
+## Thesis Publication
+
+The full master's thesis is publicly available through Dalarna University's DiVA research repository.
+
+- [Read the full thesis (PDF)](https://du.diva-portal.org/smash/get/diva2:2123252/FULLTEXT01.pdf)
+- [Thesis index on Uppsatser.se](https://www.uppsatser.se/uppsats/8879b4f800/)
+
 ---
 
 # **Research Focus**
@@ -340,13 +347,14 @@ Importantly, the probing analysis is based on candidate-conditioned sequences. T
 
 # **Academic Context**
 
-This repository accompanies a master's thesis submitted at:
+This repository accompanies a master's thesis completed at Dalarna University, Sweden, in May 2026.
 
-**Dalarna University**  
-**Master’s Degree in Microdata Analysis**
-
-**Supervisor:** Arend Hintze  
-**Examiner:** Mia Xiaoyun Zhao
+- **Author:** Nasim Maleki Najafabadi
+- **Degree:** M.Sc. in Microdata Analysis
+- **Programme:** Business Intelligence
+- **Supervisor:** Arend Hintze
+- **Examiner:** Mia Xiaoyun Zhao
+- **Full text:** [DiVA – Master's Thesis](https://du.diva-portal.org/smash/get/diva2:2123252/FULLTEXT01.pdf)
 
 ---
 
@@ -354,10 +362,12 @@ This repository accompanies a master's thesis submitted at:
 
 ```bibtex
 @mastersthesis{maleki2026,
-  title={Layer-wise Candidate-conditioned Separability and Internal Robustness in Large Language Models},
-  author={Maleki Najafabadi, Nasim},
-  school={Dalarna University},
-  year={2026}
+  title  = {Layer-wise Candidate-conditioned Separability and Internal Robustness in Large Language Models},
+  author = {Maleki Najafabadi, Nasim},
+  school = {Dalarna University},
+  year   = {2026},
+  type   = {Master's thesis},
+  url    = {https://du.diva-portal.org/smash/get/diva2:2123252/FULLTEXT01.pdf}
 }
 ```
 
